@@ -106,6 +106,23 @@ credential is missing:
 
 ## Append log — newest first
 
+- 2026-12-02 · capability · `owner-live` / `chatgpt-work` · **Connector writes
+  work without local CLI credentials; an old run's rejection is not an approval
+  diagnosis.** The connector authenticated as `menno420`, created branch
+  `codex/apk-delivery-recovery-2026-12-02`, committed its session card and opened
+  [PR #184](https://github.com/menno420/spider-swing/pull/184). `gh auth status`
+  reported no logged-in GitHub hosts; credential-presence checks found no
+  `GITHUB_PAT`, `GH_TOKEN` or `GITHUB_TOKEN` (values were not printed).
+  Rerunning job `121219789788` returned HTTP 403 with the specific message
+  `Unable to re-run this job because the workflow run was created over a month ago`.
+  The current tool inventory exposes rerun and artifact operations but no fresh
+  workflow dispatch. No pending app approval was established. The prior answer
+  asking the owner to start a build was premature: it had not inspected the
+  repository-event alternatives already used here. Follow the
+  [delivery procedure](technical/android-debug-delivery.md), and consult the
+  [session card](../.sessions/2026-12-02-apk-delivery-recovery.md) for subsequent
+  verification. This records this venue and date, not universal access.
+
 Format: `- YYYY-MM-DD · capability|wall · <venue> · finding · evidence · workaround`
 (venue ∈ `owner-live` · `autonomous-project` · `routine-fired` · `subagent` ·
 `any`; older five-field lines without a venue token stay valid — read them
