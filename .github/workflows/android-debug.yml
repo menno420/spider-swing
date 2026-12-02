@@ -34,7 +34,7 @@ on:
       - '.github/workflows/android-debug.yml'
       - '.github/android/**'
   push:
-    branches: [main, build/debug-apk-66-2026-12-02]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
