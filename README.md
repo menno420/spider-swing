@@ -252,6 +252,11 @@ Details in [`docs/technical/testing.md`](docs/technical/testing.md).
 
 Every push to `main` builds an installable debug APK.
 
+**For agents retrieving or rebuilding an APK:** follow the
+[Android debug delivery procedure](docs/technical/android-debug-delivery.md).
+It covers expired artifacts, source verification and the existing connector
+and repository-event routes before handing a build step back to the owner.
+
 1. Open the [**android-debug** workflow runs](../../actions/workflows/android-debug.yml).
 2. Click the most recent successful run.
 3. Download the **`spider-swing-android-debug`** artifact from the Artifacts
